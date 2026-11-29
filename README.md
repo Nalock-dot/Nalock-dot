@@ -36,7 +36,7 @@
 
 | Projet | Description | Stack | Lien |
 | :--- | :--- | :--- | :--- |
-| **`trade-craft`** | Tableau de bord Actions, ETF & DCA Trade Republic — esthétique bureau industriel, signaux temps réel & simulation Monte Carlo. | `Python` `Streamlit` `Plotly` | [Voir le dépôt](https://github.com/Nalock-dot/trade-craft) |
+| **`Trade-Craft`** | Tableau de bord Actions, ETF & DCA Trade Republic — esthétique bureau industriel, signaux temps réel & simulation Monte Carlo. | `Python` `Streamlit` `Plotly` | [Voir le dépôt](https://github.com/Nalock-dot/Trade-Craft) |
 | **`KZ-Luncher`** | Launcher Minecraft rapide, mat et open source, conçu pour être léger et fluide. | `Python` `WebView2` `JS` | [Voir le dépôt](https://github.com/Nalock-dot/KZ-Luncher) |
 
 ---
