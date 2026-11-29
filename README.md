@@ -8,39 +8,56 @@
  |_| \_|\__,_|_|\___/ \___|_|\_(_)
 ```
 
-### 👾 `~/whoami — Nalock!`
+### `~/whoami — Nalock!`
 
-![Status](https://img.shields.io/badge/Status-Creating_&_Building-ec4899?style=for-the-badge)
-![Community](https://img.shields.io/badge/K4ZOKU-Co--Fondateur-a855f7?style=for-the-badge)
-![Launcher](https://img.shields.io/badge/Open_Source-KZ--Luncher-22d3ee?style=for-the-badge)
+**Créateur vidéo · Co-fondateur K4ZOKU · Dev Python & Web**
+
+[![Status](https://img.shields.io/badge/Status-Building_%26_Creating-e47b1a?style=for-the-badge)](https://github.com/Nalock-dot)
+[![Community](https://img.shields.io/badge/K4ZOKU-Co--Fondateur-6f74b8?style=for-the-badge)](https://github.com/Nalock-dot)
+[![YouTube](https://img.shields.io/badge/YouTube-Essais_%26_Animation-222222?style=for-the-badge&logo=youtube&logoColor=ff4444)](https://github.com/Nalock-dot)
 
 </div>
 
 ---
 
-### 💫 À Propos De Moi :
+### `01 // À propos`
 
 ```yaml
-        Pseudo : Nalock!
-            OS : Windows 11
-    Communauté : K4ZOKU (Co-Fondateur)
-  Création Vidéo : YouTube (Essais Anime, Animation & Gaming)
-    Outils & Dev : Python • WebView2 • HTML / CSS / JavaScript
+       Pseudo : Nalock!
+      Univers : K4ZOKU (Co-Fondateur)
+        Vidéo : YouTube — Essais Anime, Animation & Gaming
+  Stack & Dev : Python · Streamlit · WebView2 · HTML / CSS / JS
+           OS : Windows 11
 ```
 
 ---
 
-### 🛠️ Projets Publics & Univers
+### `02 // Projets Open Source`
 
-- **⛏️ KZ-Luncher** — Launcher Minecraft rapide et épuré, développé en **Python & WebView2** (Licence MIT).
-- **🎬 Chaîne YouTube `Nalock!`** — Analyses et essais vidéo autour de l'animation et du jeu vidéo.
-- **⛩️ Communauté `K4ZOKU`**
+| Projet | Description | Stack | Lien |
+| :--- | :--- | :--- | :--- |
+| **`trade-craft`** | Tableau de bord Actions, ETF & DCA Trade Republic — esthétique bureau industriel, signaux temps réel & simulation Monte Carlo. | `Python` `Streamlit` `Plotly` | [Voir le dépôt](https://github.com/Nalock-dot/trade-craft) |
+| **`KZ-Luncher`** | Launcher Minecraft rapide, mat et open source, conçu pour être léger et fluide. | `Python` `WebView2` `JS` | [Voir le dépôt](https://github.com/Nalock-dot/KZ-Luncher) |
+
+---
+
+### `03 // Stack & Outils`
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=ffa133)
+![Streamlit](https://img.shields.io/badge/Streamlit-222222?style=flat-square&logo=streamlit&logoColor=e47b1a)
+![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript&logoColor=f7df1e)
+![HTML5](https://img.shields.io/badge/HTML5-222222?style=flat-square&logo=html5&logoColor=e34f26)
+![CSS3](https://img.shields.io/badge/CSS3-222222?style=flat-square&logo=css3&logoColor=1572b6)
+![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git&logoColor=f05032)
+
+</div>
 
 ---
 
 <div align="center">
 
-![Vibe](https://img.shields.io/badge/Built_with-Python_&_WebView2-a855f7?style=flat-square)
-![Theme](https://img.shields.io/badge/Vibe-Minimal_&_Open_Source-ec4899?style=flat-square)
+*Minimal · Tactile · Open Source*
 
 </div>
