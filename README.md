@@ -35,9 +35,9 @@
 ### `02 // Projets Open Source`
 
 | Projet | Description | Stack | Lien |
-| :--- | :--- | :--- | :--- |
-| **`Trade-Craft`** | Tableau de bord Actions, ETF & DCA Trade Republic — esthétique bureau industriel, signaux temps réel & simulation Monte Carlo. | ![Python](https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=ffa133) ![Streamlit](https://img.shields.io/badge/Streamlit-222222?style=flat-square&logo=streamlit&logoColor=e47b1a) ![Plotly](https://img.shields.io/badge/Plotly-222222?style=flat-square&logo=plotly&logoColor=6f74b8) | [Voir le dépôt](https://github.com/Nalock-dot/Trade-Craft) |
-| **`KZ-Luncher`** | Launcher Minecraft rapide, mat et open source, conçu pour être léger et fluide. | ![Python](https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=ffa133) ![Edge](https://img.shields.io/badge/WebView2-222222?style=flat-square&logo=microsoftedge&logoColor=22d3ee) ![JS](https://img.shields.io/badge/JS-222222?style=flat-square&logo=javascript&logoColor=f7df1e) | [Voir le dépôt](https://github.com/Nalock-dot/KZ-Luncher) |
+| :---: | :--- | :--- | :--- |
+| <a href="https://github.com/Nalock-dot/Trade-Craft"><img src="https://raw.githubusercontent.com/Nalock-dot/Trade-Craft/main/assets/logo.png" width="36" alt="Trade-Craft" /></a> | **Trade-Craft** — Tableau de bord Actions, ETF & DCA Trade Republic (bureau industriel, signaux temps réel & Monte Carlo). | ![Python](https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=ffa133) ![Streamlit](https://img.shields.io/badge/Streamlit-222222?style=flat-square&logo=streamlit&logoColor=e47b1a) ![Plotly](https://img.shields.io/badge/Plotly-222222?style=flat-square&logo=plotly&logoColor=6f74b8) | [Voir le dépôt](https://github.com/Nalock-dot/Trade-Craft) |
+| <a href="https://github.com/Nalock-dot/KZ-Luncher"><img src="https://img.shields.io/badge/KZ-222222?style=for-the-badge&logo=minecraft&logoColor=22d3ee" alt="KZ-Luncher" /></a> | **KZ-Luncher** — Launcher Minecraft rapide, mat et open source, conçu pour être léger et fluide. | ![Python](https://img.shields.io/badge/Python-222222?style=flat-square&logo=python&logoColor=ffa133) ![Edge](https://img.shields.io/badge/WebView2-222222?style=flat-square&logo=microsoftedge&logoColor=22d3ee) ![JS](https://img.shields.io/badge/JS-222222?style=flat-square&logo=javascript&logoColor=f7df1e) | [Voir le dépôt](https://github.com/Nalock-dot/KZ-Luncher) |
 
 ---
 
